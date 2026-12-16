@@ -3,13 +3,13 @@
 **Один інсталятор для Windows, який підключає Claude Desktop до Revit і Archicad.**
 Він ставить MCP-сервери, розширення pyRevit і додаток Tapir, сам прописує все в конфіг Claude, перевіряє, що сервери відповідають, і далі сам оновлюється.
 
-*English: a Windows installer that connects Claude Desktop to Autodesk Revit and Graphisoft Archicad through MCP. Download the latest `BIM-MCP-Setup-<version>.exe` from Releases.*
+*English: a Windows installer that connects Claude Desktop to Autodesk Revit and Graphisoft Archicad through MCP. Download: [BIM-MCP-Setup-1.0.8.exe](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe).*
 
-## ⬇️ Завантажити
-**[Остання версія → Releases](../../releases/latest)** — файл `BIM-MCP-Setup-<версія>.exe`.
-Архіви «Source code» на сторінці релізу GitHub додає автоматично, вони не потрібні: там лише цей README.
+## Завантаження
+### **[⬇️ Завантажити BIM MCP 1.0.8](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe)**
+Файл `BIM-MCP-Setup-1.0.8.exe`, близько 170 МБ. Завантаження починається одразу.
 
-Перевірити файл (PowerShell): `Get-FileHash .\BIM-MCP-Setup-<версія>.exe` — SHA-256 має збігатися з указаним у нотатках релізу.
+Попередні версії: [Releases](../../releases). Перевірити файл (PowerShell): `Get-FileHash .\BIM-MCP-Setup-1.0.8.exe`, SHA-256 має збігатися з указаним у нотатках релізу.
 
 
 ## Що входить
@@ -37,16 +37,6 @@
 ### Модулі RevitMCP під українську практику
 Модулі викликаються інструментом `ext_call` і підвантажуються щоразу заново, тож правки не потребують перезапуску Revit. Кожна зміна моделі виконується однією транзакцією (одне Ctrl+Z).
 
-**Оформлення за ДСТУ Б А.2.4-4/-7**
-- `dstu`: типи тексту, розмірів і відміток, одиниці, аркуші АР.
-- `dstu_layout`, `dstu_layout2`, `dstu_sheets`: розкладка аркушів АР (плани, типовий поверх, кладка, розрізи, фасади); найменший штамп, у який вміщується вид.
-- `dstu_grids`: осі на аркушах. Ховає осі без несучих конструкцій, ставить ланцюжки й габаритні розміри.
-- `dstu_keyplan` + сімейства `ДСТУ_Ключ_схема_*`: ключ-схеми з перемикачами для фрагментів.
-- `dstu_rooms`, `dstu_calc`: приміщення, групування квартир, приведена площа в специфікаціях.
-- `dstu_vent`: розгортки вентблоків.
-- `dstu_loi`, `dstu_loi2`: рівень інформації (LOI): матеріали, вогнестійкість, теплотехніка, виробник, класифікація.
-- `dstu_bim`, `dstu_disc`, `dstu_check`: чистка моделі, розділи КЗ та ІМ, зв'язки, перевірка колізій, звірка з Archicad.
-
 **Перенесення з Archicad і сімейства**
 - `uk`, `uk2`, `ukfurn`, `furn`: читання Archicad через Tapir прямо з Revit, звірка й відтворення стін, дуг, скління, колон, сходів, прорізів і меблів.
 - `wallfix`, `wallref`, `wallrep`, `wallstack`, `corners`, `ukround`, `arcwall`: пошук і виправлення зміщених, дубльованих і поверхових стін, заокруглені кути та торці.
@@ -70,7 +60,7 @@
 - Близько 1 ГБ вільного місця.
 
 ## Встановлення
-1. Завантажте `BIM-MCP-Setup-<версія>.exe` з [Releases](../../releases/latest).
+1. **[⬇️ Завантажити BIM MCP 1.0.8](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe)** (кнопка вгорі сторінки веде туди ж).
 2. **Повністю закрийте Claude Desktop** (значок у треї → Quit), інакше він перезапише налаштування. Збережіть роботу й закрийте Revit та Archicad.
 3. Запустіть інсталятор і погодьтеся на запит UAC. Якщо Windows SmartScreen попереджає про невідомого видавця: «Докладніше» → «Виконати все одно» (інсталятор поки без цифрового підпису).
 4. Виберіть мову і прийміть ліцензію.
