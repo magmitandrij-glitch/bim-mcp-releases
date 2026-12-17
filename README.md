@@ -3,13 +3,13 @@
 **Один інсталятор для Windows, який підключає Claude Desktop до Revit і Archicad.**
 Він ставить MCP-сервери, розширення pyRevit і додаток Tapir, сам прописує все в конфіг Claude, перевіряє, що сервери відповідають, і далі сам оновлюється.
 
-*English: a Windows installer that connects Claude Desktop to Autodesk Revit and Graphisoft Archicad through MCP. Download: [BIM-MCP-Setup-1.0.8.exe](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe).*
+*English: a Windows installer that connects Claude Desktop to Autodesk Revit and Graphisoft Archicad through MCP. Download: [BIM-MCP-Setup-1.0.10.exe](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.10/BIM-MCP-Setup-1.0.10.exe).*
 
 ## Завантаження
-### **[⬇️ Завантажити BIM MCP 1.0.8](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe)**
-Файл `BIM-MCP-Setup-1.0.8.exe`, близько 170 МБ. Завантаження починається одразу.
+### **[⬇️ Завантажити BIM MCP 1.0.10](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.10/BIM-MCP-Setup-1.0.10.exe)**
+Файл `BIM-MCP-Setup-1.0.10.exe`, близько 170 МБ. Завантаження починається одразу.
 
-Попередні версії: [Releases](../../releases). Перевірити файл (PowerShell): `Get-FileHash .\BIM-MCP-Setup-1.0.8.exe`, SHA-256 має збігатися з указаним у нотатках релізу.
+Попередні версії: [Releases](../../releases). Перевірити файл (PowerShell): `Get-FileHash .\BIM-MCP-Setup-1.0.10.exe`, SHA-256 має збігатися з указаним у нотатках релізу.
 
 
 ## Що входить
@@ -60,7 +60,7 @@
 - Близько 1 ГБ вільного місця.
 
 ## Встановлення
-1. **[⬇️ Завантажити BIM MCP 1.0.8](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.8/BIM-MCP-Setup-1.0.8.exe)** (кнопка вгорі сторінки веде туди ж).
+1. **[⬇️ Завантажити BIM MCP 1.0.10](https://github.com/magmitandrij-glitch/bim-mcp-releases/releases/download/v1.0.10/BIM-MCP-Setup-1.0.10.exe)** (кнопка вгорі сторінки веде туди ж).
 2. **Повністю закрийте Claude Desktop** (значок у треї → Quit), інакше він перезапише налаштування. Збережіть роботу й закрийте Revit та Archicad.
 3. Запустіть інсталятор і погодьтеся на запит UAC. Якщо Windows SmartScreen попереджає про невідомого видавця: «Докладніше» → «Виконати все одно» (інсталятор поки без цифрового підпису).
 4. Виберіть мову і прийміть ліцензію.
